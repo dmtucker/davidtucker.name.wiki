@@ -1,6 +1,4 @@
-# Project Statuses
-
-## active
+# active
 * [ancestry](//github.com/dmtucker/ancestry)
 * [backlog](//github.com/dmtucker/backlog)
 * [botd](//github.com/dmtucker/botd)
@@ -27,8 +25,7 @@
 * [sensus](//github.com/dmtucker/sensus)
 * [cs160](//github.com/dmtucker/cs160)
 
-
-## inactive
+# inactive
 * [art80f](//github.com/dmtucker/art80f)
 * [assassins](//github.com/dmtucker/assassins)
 * [netsync](//github.com/dmtucker/netsync)
@@ -41,7 +38,6 @@
 * [www.santacruzsound.com](//github.com/dmtucker/www.santacruzsound.com)
 * [www.saroorindiancuisine.com](//github.com/dmtucker/www.saroorindiancuisine.com)
 
-
-## forks
+# forks
 * [hostfileupdate](//github.com/dmtucker/hostfileupdate)
 * [peridot](//github.com/dmtucker/peridot)
