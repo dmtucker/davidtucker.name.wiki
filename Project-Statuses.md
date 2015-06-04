@@ -6,7 +6,6 @@
 * [datamap](//gitlab.com/dmtucker/datamap)
 * [dmtucker.github.io](//github.com/dmtucker)
 * [EAP](//github.com/dmtucker/EAP)
-* [gizmos](//github.com/dmtucker/gizmos)
 * [gjtk](//github.com/dmtucker/gjtk)
 * [gjtk-js](//github.com/dmtucker/gjtk-js)
 * [gjtk-py](//github.com/dmtucker/gjtk-py)
@@ -24,6 +23,7 @@
 # inactive
 * [assassins](//github.com/dmtucker/assassins)
 * [conmon](//github.com/dmtucker/conmon)
+* [gizmos](//github.com/dmtucker/gizmos)
 
 # forks
 * [hostfileupdate](//github.com/dmtucker/hostfileupdate)
