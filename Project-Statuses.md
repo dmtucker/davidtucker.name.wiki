@@ -27,6 +27,7 @@
 
 # forks
 * [hostfileupdate](//github.com/dmtucker/hostfileupdate)
+* [open-fusion-webapp](//github.com/dmtucker/open-fusion-webapp)
 * [peridot](//github.com/dmtucker/peridot)
 
 # retired
