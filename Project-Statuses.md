@@ -32,8 +32,8 @@
 # retired
 * [art80f](//github.com/dmtucker/art80f)
 * [ce121](//github.com/dmtucker/ce121)
-* [ce129](//github.com/dmtucker/sensus)
-* [ce156](//github.com/dmtucker/caesar)
+* [ce129](//github.com/dmtucker/ce129)
+* [ce156](//github.com/dmtucker/ce156)
 * [cs160](//github.com/dmtucker/cs160)
 * [cs183](//github.com/dmtucker/cs183)
 * [netsync](//github.com/dmtucker/netsync)
